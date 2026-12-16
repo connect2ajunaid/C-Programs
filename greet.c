@@ -1,14 +1,17 @@
-#include<stdio.h>
-void greeting(int n){
-    if(n==0) return;
+#include <stdio.h>
+void greeting(int n)
+{
+    if (n == 0)
+        return;
     printf("good morning!!\n");
-    greeting(n-1);
+    greeting(n - 1);
     return;
 }
-int main(){
+int main()
+{
     int n;
     printf("Enter  number of greeting: ");
     scanf("%d", &n);
     greeting(n);
-      return 0;
+    return 0;
 }
