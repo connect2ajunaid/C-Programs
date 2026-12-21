@@ -7,8 +7,7 @@ void greeting(int n)
     greeting(n - 1);
     return;
 }
-int main()
-{
+int main() {
     int n;
     printf("Enter  number of greeting: ");
     scanf("%d", &n);
