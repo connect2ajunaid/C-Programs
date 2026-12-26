@@ -10,8 +10,8 @@ int main()
     printf("Enter the exponent: ");
     scanf("%d", &exponent);
 
-    expo = exponent;
-
+    expo = exponent;\  
+ 
     if (exponent > 0)
     {
         while (exponent != 0)
